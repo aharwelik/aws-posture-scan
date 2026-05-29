@@ -14,7 +14,7 @@
 
 The **core of a cloud security posture management (CSPM) tool** for AWS, open and free. Collect a **read-only** snapshot of an account, then score it against a CIS-style benchmark and get a graded, per-domain report card with remediation. No agents, no SaaS, **your config never leaves the account.**
 
-🌐 **Landing page:** [`web/index.html`](web/index.html) (ready for GitHub Pages)
+**Landing page:** [`web/index.html`](web/index.html) (ready for GitHub Pages)
 
 > Sibling project: [azure-posture-scan](https://github.com/aharwelik/azure-posture-scan) — same engine, Azure benchmark.
 
@@ -61,6 +61,6 @@ bash tests/run-tests.sh    # 8 passed, 0 failed
 ## Author
 
 **Anthony Harwelik** — security & AI engineering
-📧 [aharwelik@gmail.com](mailto:aharwelik@gmail.com) · 🐙 [github.com/aharwelik](https://github.com/aharwelik)
+[aharwelik@gmail.com](mailto:aharwelik@gmail.com) · [github.com/aharwelik](https://github.com/aharwelik)
 
 <sub>© 2026 Anthony Harwelik · MIT License · Posture scoring without the price tag.</sub>
