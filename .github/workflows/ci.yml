@@ -1,0 +1,23 @@
+name: ci
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: shellcheck (errors only)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y shellcheck
+          shellcheck -S error bash/*.sh tests/run-tests.sh
+
+      - name: bash syntax
+        run: for f in bash/*.sh; do bash -n "$f"; done
+
+      - name: run test harness
+        run: bash tests/run-tests.sh

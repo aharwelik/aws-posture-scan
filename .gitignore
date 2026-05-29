@@ -1,0 +1,13 @@
+# snapshots + reports (contain account detail)
+aws-snapshot.json
+snap*.json
+report.*
+*.html
+!web/index.html
+
+# os / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
